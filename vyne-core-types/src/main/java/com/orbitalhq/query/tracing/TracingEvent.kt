@@ -149,7 +149,7 @@ enum class TracingEventKind {
     * Indicates whether this specific event is tracking a successful interaction.
     * Does not track the interaction of the full exchange.
     * For example, a request event has an OK state if it was delivered to the destination, regardless of whether the
-    * full exchange was succesful.
+    * full exchange was successful.
     */
    OK,
 
